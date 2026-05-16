@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Study Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+
+    <h1>📚 Study Tracker</h1>
+
+    <div class="top-bar">
+
+      <input
+        type="text"
+        id="taskInput"
+        placeholder="Enter study task"
+      >
+
+      <button onclick="addTask()">Add</button>
+
+      <button onclick="resetTasks()">🔄</button>
+
+      <button onclick="toggleDarkMode()">🌙</button>
+
+    </div>
+
+    <div class="progress-container">
+      <div id="progressBar"></div>
+    </div>
+
+    <p id="progressText">0% Completed</p>
+
+    <!-- PENDING -->
+    <h2>⏳ Pending Tasks</h2>
+    <ul id="pendingList"></ul>
+
+    <!-- COMPLETED -->
+    <h2 class="completed-title">
+      ✅ Completed Tasks
+    </h2>
+
+    <ul id="completedList"></ul>
+
+    <!-- UNCOMPLETED -->
+    <h2 class="uncompleted-title">
+      ❌ Uncompleted Tasks
+    </h2>
+
+    <ul id="uncompletedList"></ul>
+
+    <!-- QUOTES -->
+    <div class="quote-box">
+      <p id="quote"></p>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
